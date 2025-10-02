@@ -1,0 +1,9 @@
+version: "3.8"
+
+services:
+  react-app:
+    container_name: SKUD_Converter
+    build: .
+    ports:
+      - "80:80"
+    restart: always

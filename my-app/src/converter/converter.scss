@@ -1,0 +1,96 @@
+.converter {
+  font-family: Nunito, sans-serif;
+  margin: 0 auto;
+  width: 70%;
+  max-width: 1200px;
+
+  &__search {
+    display: flex;
+    font-family: Nunito, sans-serif;
+    justify-content: space-between;
+
+    &-text {
+      font-size: 20px;
+      padding: 12px;
+      border-radius: 4px;
+      border: 1px solid rgba(0, 0, 0, 0.2);
+      font-family: Nunito, sans-serif;
+    }
+
+    &-delete {
+      display: none;
+      justify-content: center;
+      align-items: center;
+      position: relative;
+      font-size: 26px;
+      font-weight: 600;
+      cursor: pointer;
+      width: 16px;
+      height: 16px;
+      color: #5a5a5a;
+      left: -51px;
+      top: 17px;
+
+      &--visible {
+        display: flex;
+      }
+    }
+
+    &-xlsx {
+      border: 0;
+      background-color: #009879;
+      color: #fff;
+      padding: 16px;
+
+      &:hover {
+        background-color: #fff;
+        color: #000;
+        border: 1px solid #009879;
+        cursor: pointer;
+      }
+    }
+  }
+
+  &_table {
+    font-family: Nunito, sans-serif;
+    margin: 25px auto;
+    border-collapse: collapse;
+    font-size: 1.1em;
+    width: 100%;
+    box-shadow: 5px 5px 20px rgba(0, 0, 0, 0.5);
+
+    & thead tr {
+      background-color: #009879;
+      color: #ffffff;
+      text-align: center;
+      cursor: pointer;
+    }
+
+    & td, & th {
+      padding: 12px 15px;
+    }
+
+    & tbody tr {
+      border-bottom: 1px solid #dddddd;
+    }
+
+    & tbody tr:nth-of-type(even) {
+      background-color: #f3f3f3;
+    }
+
+    & tbody tr:last-of-type {
+      border-bottom: 2px solid #009879;
+    }
+
+    & tbody tr:hover {
+      font-weight: bold;
+      color: #009879;
+      cursor: pointer;
+      background-color: #d5f1df;
+    }
+
+    &-fio {
+      text-align: left;
+    }
+  }
+}
